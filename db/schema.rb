@@ -78,7 +78,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_12_11_041628) do
     t.bigint "owner_id", null: false
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
-    t.index ["owner_type", "owner_id"], name: "index_wallets_on_owner"
+    t.index ["owner_type", "owner_id"], name: "index_wallets_on_owner_type_and_owner_id", unique: true
   end
 
   add_foreign_key "memberships", "teams"
